@@ -1,0 +1,169 @@
+/* 1400, 1199, 991, 767, 575, 480, 360, 320 */
+/* CSS Index
+-----------------------------------
+1.default css
+-----------------------------------
+*/
+
+/* min-width 1500 */
+@media (max-width: 1600px) {
+
+    
+}
+/* min-width 1500 */
+@media (max-width: 1500px) {
+   
+}
+
+/* max-width 1399 */
+@media (max-width: 1399.98px) {
+
+
+
+}
+
+/* max-width 1199 */
+@media (max-width: 1199.98px) {
+
+/* header section start */
+.bravo-header-logo img {
+    max-width: clamp(100px , 50vw ,120px);
+}
+.bravo-header-actions, .bravo-header-right {
+    gap: 10px;
+}
+.bravo-nav ul li {
+    margin-right: 5px;
+}
+.bravo-nav ul li a {
+    font-size: 12px;
+}
+.bravo-header-actions .bravo-btn {
+    font-size: 10px;
+}
+/* header section end */
+
+}
+
+/* max-width 991 */
+@media (max-width: 991.98px) {
+
+/* header section start */
+.bravo-header-contact {
+    gap: 10px;
+}
+.bravo-header-logo img {
+    max-width: clamp(100px , 50vw ,165px);
+}
+/* header section end */
+
+/* banner section */
+.bottom-sub-title {
+    font-size: 24px;
+}
+.banner-area {
+    padding: 170px 0 120px;
+}
+/* banner section */
+
+/* about intro section start */
+/* flex 100% */
+.about-intro-area .col {
+    flex: 1 0 100%;
+}
+/* mx auto */
+.about-intro-img-wrapper ,
+.about-intro-img-wrapper img {
+    margin-right: auto;
+    margin-left: auto;
+}
+.about-intro-img-wrapper {
+    width: clamp(280px, 90vw, 700px);
+}
+/* about intro section end */
+
+
+
+
+}
+
+/* max-width 767 */
+@media (max-width: 767.98px) {
+
+
+/* banner section */
+.banner-area {
+    padding: 120px 0;
+}
+.banner-content .bottom-sub-title {
+    letter-spacing: 0.25px;
+}
+.banner-content p {
+    letter-spacing: 0.5px;
+}
+/* banner section */
+
+
+
+}
+
+/* max-width 575 */
+@media (max-width: 575.98px) {
+
+
+
+/* banner section */
+.banner-area {
+    padding: 100px 0;
+}
+.banner-content .bottom-sub-title {
+    letter-spacing: 0.10px;
+}
+
+.bottom-sub-title {
+    font-size: 20px;
+}
+/* banner section */
+
+}
+
+/* max-width 479 */
+@media (max-width: 479.98px) {
+
+body {
+    font-size: 16px;
+}
+.top-sub-title {
+    font-size: 12px;
+}
+
+}
+
+/* max-width 383 */
+@media (max-width: 380px) {
+h1 {
+    font-size: 36px;
+}
+h2 {
+    font-size: 30px;
+}
+h3 {
+    font-size: 24px;
+}
+
+/* banner section */
+.bottom-sub-title {
+    font-size: 16px;
+}
+
+.banner-content .bottom-sub-title ,
+.banner-content p {
+    letter-spacing: 0;
+}
+body {
+    font-size: 14px;
+}
+/* banner section */
+
+
+}
