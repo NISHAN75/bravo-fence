@@ -68,10 +68,13 @@
 
 /* about intro section start */
 /* flex 100% */
+.financing-banner-card .col,
 .about-intro-area .col {
     flex: 1 0 100%;
 }
 /* mx auto */
+.financing-options-img ,
+.financing-banner-card-img-info ,
 .about-intro-img-wrapper ,
 .about-intro-img-wrapper img {
     margin-right: auto;
@@ -80,7 +83,31 @@
 .about-intro-img-wrapper {
     width: clamp(280px, 90vw, 700px);
 }
+.financing-banner-card-img-info {
+    max-width: 380px;
+}
+.financing-banner-card-img-wrapper,
+.financing-banner-card.version-2 .financing-banner-card-img-wrapper {
+    max-width: 100%;
+}
+/* br d-none */
+br{
+    display: none;
+}
 /* about intro section end */
+
+/* financing section */
+.financing-banner-card.version-2 .financing-banner-card-content {
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 16px;
+}
+.financing-banner-card.version-2 .financing-banner-card-img-wrapper {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
+/* financing section */
 
 
 

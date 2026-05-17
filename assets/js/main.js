@@ -48,6 +48,73 @@
             });
         }
         setupToggleMenu(".mobile-nav a", ".sub-menu", ".menu-item-has-children");
+
+        // Fence Slider
+        let fenceSlider = new Swiper(".fence-materials-slider", {
+
+            slidesPerView: 1, 
+            spaceBetween: 0,
+            allowTouchMove: true, 
+
+            breakpoints: {
+                480: {
+                    slidesPerView: 2,
+                },
+                768: {
+                    slidesPerView: 3,
+                    allowTouchMove: true 
+                },
+                992: {
+                    slidesPerView: 5,
+                    allowTouchMove: false 
+                }
+            }
+        });
+
+        let gallerySlider = new Swiper(".gallery-inspiration-slider", {
+            slidesPerView: 1, 
+            spaceBetween: 26,
+            breakpoints: {
+                480: {
+                    slidesPerView: 2,
+                },
+                768: {
+                    slidesPerView: 3,
+
+                },
+                992: {
+                    slidesPerView: 4,
+                }
+            }, 
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+        let testimonialSlider = new Swiper(".testimonial-slider", {
+            slidesPerView: 1, 
+            spaceBetween: 10,
+            breakpoints: {
+                576: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                992: {
+                    slidesPerView: 2,
+                    spaceBetween: 48,
+                }
+            }, 
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+
+
+
+
+
+
         
         // OverlayScrollbars
         const {
