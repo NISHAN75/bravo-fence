@@ -231,7 +231,7 @@ input:focus , textarea:focus{
     color: #EE403D;
     font-size: 14px;
     font-weight: 700;
-    line-height: 1.42;
+
     letter-spacing: 2px;
     text-transform: uppercase;
 }
@@ -278,7 +278,6 @@ input:focus , textarea:focus{
     border-radius: 16px;
     border: 4px solid #FFF;
     background: #FFF;
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.10), 0 8px 10px -6px rgba(0, 0, 0, 0.10);
     display: block;
     width: 100%;
 }
@@ -737,6 +736,7 @@ a.bravo-header-info-item:hover{
     --bs-gutter-x: clamp(20px, 3vw, 32px);
     --bs-gutter-y: clamp(20px, 3vw, 32px);
 }
+.location-missing-notice-box ,
 .fence-process-card ,
 .feature-card{
     border-radius: 2px 2px 16px 16px;
@@ -920,7 +920,6 @@ a.bravo-header-info-item:hover{
 }
 .financing-banner-card.version-2{
     border: 0;
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.10), 0 8px 10px -6px rgba(0, 0, 0, 0.10);
 }
 .financing-banner-card.version-2 .financing-banner-card-content p,
 .financing-banner-card.version-2 .financing-banner-card-content h3 {
@@ -1154,3 +1153,103 @@ a.bravo-header-info-item:hover{
     max-width: 496px;
 }
 /* testimonial */
+
+
+/* service-coverage */
+.service-coverage-area {
+    padding: clamp(50px, 8vw, 100px) 0 clamp(50px, 10vw, 115px);
+}
+.service-coverage-area::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(0deg, rgba(54, 117, 186, 0.95) 0%, rgba(54, 117, 186, 0.95) 100%);
+    z-index: 1;
+}
+.service-coverage-area .section-title-wrapper p {
+    color: rgba(255, 255, 255, 0.80);
+    font-family: "Aleo", serif;
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.4;
+}
+.box-btn {
+    color: #FFF;
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(13px, 1.2vw, 14px);
+    font-weight: 700;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+    border-radius: 6px;
+    border: 0;
+    background: rgba(255, 255, 255, 0.15);
+    padding: clamp(6px, 1vw, 8px) clamp(12px, 1.5vw, 16px);
+    min-width: clamp(130px, 18vw, 150.4px);
+    display: inline-block;
+    transition: all 0.3s linear;
+}
+.box-btn:hover {
+    background: rgba(255, 255, 255, 0.40);
+    color: #fff;
+}
+.coverage-cities-grid-box{
+    column-gap: 8px;
+    row-gap: 12px;
+}
+
+.location-missing-notice-box {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    padding: clamp(20px, 3vw, 32px);
+}
+.location-missing-notice-box > div {
+    flex: 1 0 0%;
+}
+.location-notice-icon {
+    max-width: 40px;
+}
+.branch-office-card address a ,
+.top-sub-title ,
+.box-btn,
+.branch-office-card.bg-white p{
+    line-height: 1.42;
+}
+.branch-office-card address a {
+    color: #45556C;
+    font-size: clamp(13px, 1.2vw, 14px);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+.branch-office-card address a:hover{
+    color: #3675BA;
+}
+.img-card,
+.financing-banner-card.version-2 ,
+.branch-office-card{
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.10), 0 8px 10px -6px rgba(0, 0, 0, 0.10);
+}
+
+.branch-office-card {
+    padding:
+        clamp(24px, 3.5vw, 32px)
+        clamp(24px, 4vw, 48px)
+        clamp(32px, 5vw, 48px)
+        clamp(24px, 3vw, 36px);
+}
+.branch-office-card {
+    padding:
+        clamp(24px, 3.5vw, 32px)
+        clamp(24px, 4vw, 48px)
+        clamp(32px, 5vw, 48px)
+        clamp(24px, 3vw, 36px);
+    max-width: 352px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: 0;
+}
+.service-locations-info {
+    max-width: clamp(560px, 80vw, 784px);
+}
+/* service-coverage */

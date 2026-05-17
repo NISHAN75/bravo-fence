@@ -43,6 +43,12 @@
 }
 /* header section end */
 
+/* service-coverage */
+.service-locations-info {
+    max-width: clamp(560px, 80vw, 630px);
+}
+/* service-coverage */
+
 }
 
 /* max-width 991 */
@@ -73,6 +79,7 @@
     flex: 1 0 100%;
 }
 /* mx auto */
+.branch-office-card ,
 .financing-options-img ,
 .financing-banner-card-img-info ,
 .about-intro-img-wrapper ,
@@ -86,6 +93,7 @@
 .financing-banner-card-img-info {
     max-width: 380px;
 }
+.service-locations-info ,
 .financing-banner-card-img-wrapper,
 .financing-banner-card.version-2 .financing-banner-card-img-wrapper {
     max-width: 100%;
