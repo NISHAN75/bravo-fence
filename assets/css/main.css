@@ -117,29 +117,26 @@ input[type="password"],
 input[type="url"], 
 textarea {
     width: 100%;
-    padding: 12px;
+    padding: 12px 16px;
     background: #fff;
-    border: 1px solid #000;
-    color: rgba(80, 80, 80, 0.50);
-    font-family: "Helvetica", sans-serif;
+    border-radius: 6px;
+    border: 2px solid #DCE9F7;
+    color: rgba(29, 41, 61, 0.50);
+    font-family: "Open Sans", sans-serif;
     font-size: 16px;
     font-weight: 400;
     line-height: 1.5;
     opacity: 1;
 }
-textarea{
-	height: 116px;
+textarea {
+    height: 124px;
 }
 input:focus , textarea:focus{
 	outline: none;
 	box-shadow: none;
 }
 ::placeholder {
-    color: rgba(80, 80, 80, 0.50);
-    font-family: "Roboto", sans-serif;
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1.5;
+    color: rgba(29, 41, 61, 0.50);
 }
 /* input */
 
@@ -150,6 +147,9 @@ input:focus , textarea:focus{
 }
 .bg-bluish{
     background-color: #3675BA;
+}
+.bg-blue-wood{
+    background-color: #314158;
 }
 
 .bg-mist{
@@ -229,9 +229,7 @@ input:focus , textarea:focus{
 }
 .top-sub-title {
     color: #EE403D;
-    font-size: 14px;
     font-weight: 700;
-
     letter-spacing: 2px;
     text-transform: uppercase;
 }
@@ -274,17 +272,23 @@ input:focus , textarea:focus{
 }
 
 /* common class */
+.process-timeline-step-number  ,
+.img-card{
+    border: 4px solid #FFF;
+}
 .img-card {
     border-radius: 16px;
-    border: 4px solid #FFF;
     background: #FFF;
     display: block;
     width: 100%;
 }
+.process-section ,
+.common-bg{
+    background: rgba(220, 233, 247, 0.25);
+}
 .common-bg{
     border-top: 1px solid rgba(52, 79, 99, 0.10);
     border-bottom: 1px solid rgba(52, 79, 99, 0.10);
-    background: rgba(220, 233, 247, 0.25);
 }
 
 
@@ -344,7 +348,6 @@ h6 {
 }
 .bravo-header-info-item {
     color: #DCE9F7;
-    font-size: 12px;
     font-weight: 700;
     line-height: 16px;
     letter-spacing: 0.6px;
@@ -362,6 +365,8 @@ a.bravo-header-info-item:hover{
     box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.50);
     padding: 13px 0px;
 }
+.residential-fencing-solutions  ul ,
+.footer-box-wrapper ul,
 .financing-options-content ul ,
 .mobile-nav ul ,
 .bravo-nav ul {
@@ -369,6 +374,7 @@ a.bravo-header-info-item:hover{
     margin: 0;
     padding: 0;
 }
+
 .mobile-menu li,
 .bravo-nav ul li {
     position: relative;
@@ -427,9 +433,13 @@ a.bravo-header-info-item:hover{
     display: block; 
     width: 100%;
 }
+.other-link ,
+.copy-right-text  ,
+.bravo-nav ul li .sub-menu li a{
+    font-size: 13px;
+}
 .bravo-nav ul li .sub-menu li a {
     display: block;
-    font-size: 13px;
     font-weight: 500;
     padding: 8px 20px;
     text-transform: capitalize; 
@@ -454,7 +464,6 @@ a.bravo-header-info-item:hover{
 }
 .bravo-header-actions .bravo-btn {
     padding: 7.2px 14px;
-    font-size: 12px;
     letter-spacing: 1.2px;
 }
 .bravo-header-info-item svg {
@@ -665,7 +674,9 @@ a.bravo-header-info-item:hover{
 .banner-content {
     max-width: 623px;
 }
-.banner-content.text-center.mx-auto h1 {
+.fence-materials-section .title-48,
+.team-member-modal-content h6 ,
+.banner-content h1 {
     letter-spacing: -0.025em;
 }
 .banner-content .bottom-sub-title{
@@ -676,6 +687,24 @@ a.bravo-header-info-item:hover{
     line-height: 1.55;
     letter-spacing: 2px;
     text-transform: uppercase;
+}
+
+/* banner  */
+.banner-secondary {
+    padding: clamp(80px, 10vw, 164px) 0;
+}
+.banner-secondary::before {
+    background: rgba(0, 0, 0, 0.50);
+}
+.banner-secondary  .banner-content {
+    max-width: 100%;
+}
+.banner-secondary .banner-content h1 {
+    line-height: 1;
+    letter-spacing: 0.05em;
+}
+.residential-banner::before{
+    background: linear-gradient(0deg, rgba(52, 79, 99, 0.60) 0%, rgba(52, 79, 99, 0.60) 100%);
 }
 /* banner section */
 
@@ -729,13 +758,15 @@ a.bravo-header-info-item:hover{
     font-size: clamp(15px, 1.2vw, 20px);
     line-height: 1.4;
 }
-
+.process-timeline-wrapper .row,
+.top-footer-area .row ,
 .fence-process-card-wrapper .row,
 .fencing-services-card-wrapper .row,
 .feature-card-wrapper .row {
     --bs-gutter-x: clamp(20px, 3vw, 32px);
     --bs-gutter-y: clamp(20px, 3vw, 32px);
 }
+.contact-form-wrapper ,
 .location-missing-notice-box ,
 .fence-process-card ,
 .feature-card{
@@ -763,12 +794,20 @@ a.bravo-header-info-item:hover{
     width: clamp(24px, 2.5vw, 32px);
     height: clamp(24px, 2.5vw, 32px);
 }
+.our-team-card-content h6 ,
+.accordion-header ,
 .author-info h6,
 .fence-process-card h4 ,
 .fencing-services-card-content h5 ,
 .feature-card-content h5 {
     letter-spacing: 0.025em;
 }
+.residential-fencing-content p ,
+.footer-contact-info a ,
+.footer-box-wrapper ul li a ,
+.footer-box-wrapper ul li ,
+.footer-box-wrapper p,
+.accordion-body p,
 .testimonial-card blockquote,
 .fence-process-card p ,
 .feature-card-content p {
@@ -803,6 +842,8 @@ a.bravo-header-info-item:hover{
     clamp(18px, 2vw, 24px)
     clamp(18px, 2vw, 24px);
 }
+.residential-fencing-content .title-48 ,
+.residential-fencing-solutions .bottom-sub-title ,
 .fencing-services-card-content h5 {
     line-height: 1.25;
 }
@@ -860,6 +901,15 @@ a.bravo-header-info-item:hover{
 .section-padding {
     padding: clamp(52px, 10vw, 128px) 0;
 }
+.section-sm-padding {
+    padding: clamp(52px, 10vw, 64px) 0;
+}
+.section-md-padding {
+    padding: clamp(52px, 10vw, 80px) 0;
+}
+.section-lg-padding {
+    padding: clamp(52px, 10vw, 96px) 0;
+}
 .owner-word-area::before{
     content: "";
     position: absolute;
@@ -893,6 +943,7 @@ a.bravo-header-info-item:hover{
 .financing-banner-card {
     border: 1px solid #DDD;
     box-shadow: 0 8px 10px -6px rgba(0, 0, 0, 0.10);
+    margin-bottom: clamp(32px, 5vw, 56px);
 }
 .financing-banner-card-content {
     padding: clamp(32px, 5vw, 56px) clamp(24px, 4vw, 48px);
@@ -935,6 +986,7 @@ a.bravo-header-info-item:hover{
     border-bottom-right-radius: 16px;
     background: #344F63;
 }
+
 /* financing section */
 
 /* financing options section */
@@ -947,6 +999,12 @@ a.bravo-header-info-item:hover{
 .financing-options-content ul {
     margin: clamp(16px, 2.5vw, 24px) 0;
 }
+.client-reviews-slider .testimonial-card blockquote ,
+.premium-service-content p ,
+.residential-fencing-solutions ul li ,
+.residential-fencing-content p ,
+.process-section .section-title-wrapper p  ,
+.about-section .section-title-wrapper p ,
 .financing-options-content ul li ,
 .financing-options-content p{
     color: #314158;
@@ -972,6 +1030,7 @@ a.bravo-header-info-item:hover{
     border-radius: 100%;
     top: 13px;
 }
+.benefits-card-content p  ,
 .financing-options-content p {
     font-size: 16px;
 }
@@ -993,6 +1052,25 @@ a.bravo-header-info-item:hover{
     max-width: 584px;
     margin-right: 0;
     margin-left: auto;
+}
+.financing-options-section.version-2 .financing-options-content ul li {
+    margin-left: 0;
+    padding-left: clamp(20px, 3vw, 32px);
+}
+
+.financing-options-section.version-2 .financing-options-content ul li::before {
+    height: clamp(10px, 1.5vw, 12px);
+    width: clamp(10px, 1.5vw, 12px);
+    top: clamp(6px, 1vw, 8px);
+}
+.financing-options-section.version-2 .we-accept-info {
+    margin-top: clamp(12px, 2.5vw, 34px);
+}
+.financing-options-section.version-2 .row {
+    --bs-gutter-x: clamp(24px, 4vw, 48px);
+}
+.financing-section.version-2 {
+    padding: clamp(64px, 8vw, 96px) 0 clamp(40px, 5vw, 62px);
 }
 /* financing options section */
 
@@ -1041,12 +1119,12 @@ a.bravo-header-info-item:hover{
     border-radius: 100%;
     background: #EE403D;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.10), 0 2px 4px -2px rgba(0, 0, 0, 0.10);
-    font-size: clamp(16px, 2vw, 20px);
     line-height: 1.4;
     top: 0;
     right: 0;
     transform: translate(50%, -50%);
 }
+.footer-box-wrapper p ,
 .testimonial-card blockquote, 
 .fence-process-card p {
    line-height: 1.62
@@ -1059,10 +1137,15 @@ a.bravo-header-info-item:hover{
 .gallery-inspiration-section {
     padding: clamp(50px, 10vw, 128px) 0 clamp(32px, 6vw, 46px);
 }
+.our-team-card img ,
+.process-timeline-step-title  ,
+.gallery-inspiration-card{
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.10), 0 1px 2px -1px rgba(0, 0, 0, 0.10);
+}
 .gallery-inspiration-card {
     border: 1px solid #F1F5F9;
     background: rgba(220, 233, 247, 0.20);
-    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.10), 0 1px 2px -1px rgba(0, 0, 0, 0.10);
+
 }
 .gallery-inspiration-slider .bravo-btn {
     margin-top: clamp(24px, 4vw, 48px);
@@ -1075,6 +1158,14 @@ a.bravo-header-info-item:hover{
 .swiper-button-next:after, .swiper-button-prev:after {
     font-size: 0;
 }
+.swiper-button-next, .swiper-rtl .swiper-button-prev {
+    right: 0;
+    left: auto;
+}
+.swiper-button-prev, .swiper-rtl .swiper-button-next {
+    left: 0;
+    right: auto;
+}
 .swiper-icon {
     height: clamp(40px, 4vw, 49px);
     width: clamp(40px, 4vw, 49px);
@@ -1085,24 +1176,30 @@ a.bravo-header-info-item:hover{
     height: clamp(12px, 1.5vw, 16px);
     width: auto;
 }
-.swiper-button-prev.swiper-icon svg{
+.swiper-button-prev.swiper-icon.swiper-bottom-icon  svg{
     margin-left: -5px;
 }
-.swiper-button-next.swiper-icon svg {
+.swiper-button-next.swiper-icon.swiper-bottom-icon  svg {
     margin-right: -5px;
 }
-.swiper-icon {
+.swiper-button-prev.swiper-icon svg{
+    margin-left: -3px;
+}
+.swiper-button-next.swiper-icon svg {
+    margin-right: -3px;
+}
+.swiper-icon.swiper-bottom-icon {
     position: absolute;
     top: auto;
     bottom: 0;
 }
 
-.swiper-button-prev.swiper-icon {
+.swiper-button-prev.swiper-icon.swiper-bottom-icon{
     left: 50%;
     transform: translateX(calc(-50% - clamp(24px, 3vw, 30.5px)));
 }
 
-.swiper-button-next.swiper-icon {
+.swiper-button-next.swiper-icon.swiper-bottom-icon {
     right: 50%;
     transform: translateX(calc(50% + clamp(24px, 3vw, 30.5px)));
 }
@@ -1114,10 +1211,17 @@ a.bravo-header-info-item:hover{
 .testimonial-area {
     padding: clamp(50px, 8vw, 100px) 0 clamp(40px, 5vw, 64px);
 }
+.testimonial-area .container {
+    max-width: 1260px;
+}
 .testimonial-slider {
     padding-bottom: clamp(60px, 6vw, 93px);
+    padding-right: 10px;
+    padding-left: 10px;
 }
-
+.benefits-card  ,
+.residential-fencing-solutions ,
+.process-timeline-step-number ,
 .financing-options-img,
 .testimonial-card {
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.10), 0 4px 6px -4px rgba(0, 0, 0, 0.10);
@@ -1144,10 +1248,14 @@ a.bravo-header-info-item:hover{
     padding-top: clamp(16px, 2.5vw, 25px);
     margin-top: clamp(20px, 3.5vw, 32px);
 }
+.our-team-card-content p ,
+.contact-form-wrapper .bottom-section p ,
+.author-info p{
+   color: #62748E;
+}
+
 .author-info p {
-    color: #62748E;
     font-family: "Aleo", serif !important;
-    font-size: 14px;
 }
 .testimonial-card blockquote{
     max-width: 496px;
@@ -1171,7 +1279,6 @@ a.bravo-header-info-item:hover{
 .service-coverage-area .section-title-wrapper p {
     color: rgba(255, 255, 255, 0.80);
     font-family: "Aleo", serif;
-    font-size: clamp(16px, 2vw, 20px);
     line-height: 1.4;
 }
 .box-btn {
@@ -1197,9 +1304,14 @@ a.bravo-header-info-item:hover{
     column-gap: 8px;
     row-gap: 12px;
 }
+.footer-contact-logo:hover,
+.about-img-wrapper img ,
+.contact-form-wrapper ,
+.location-missing-notice-box{
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
 
 .location-missing-notice-box {
-    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
     padding: clamp(20px, 3vw, 32px);
 }
 .location-missing-notice-box > div {
@@ -1208,6 +1320,7 @@ a.bravo-header-info-item:hover{
 .location-notice-icon {
     max-width: 40px;
 }
+.contact-info label ,
 .branch-office-card address a ,
 .top-sub-title ,
 .box-btn,
@@ -1225,6 +1338,7 @@ a.bravo-header-info-item:hover{
 .branch-office-card address a:hover{
     color: #3675BA;
 }
+.premium-service-img ,
 .img-card,
 .financing-banner-card.version-2 ,
 .branch-office-card{
@@ -1256,4 +1370,534 @@ a.bravo-header-info-item:hover{
 
 
 /* faq section start */
+.faq-fencing-section {
+    padding: clamp(50px, 10vw, 128px) 0 clamp(70px, 12vw, 163px);
+}
+.faq-fencing-section .section-title-wrapper p {
+    line-height: 1.4;
+}
+/* accordion */
+.accordion-item:first-of-type {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+.accordion-item:last-of-type {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.accordion {
+    --bs-accordion-color: #45556C;
+    --bs-accordion-bg: #fff;
+}
+.faq-accordion-container {
+    max-width: 896px;
+    width: 100%;
+    margin-top: clamp(48px, 8vw, 90px);
+}
+.accordion-item {
+    border: 0;
+    border-bottom: 1px solid #E2E8F0;
+    margin-bottom: clamp(10px, 2vw, 17px);
+    transition: all 0.3s linear;
+}
+.accordion-item:last-child{
+    margin-bottom: 0;
+}
+.accordion .accordion-item:has(.accordion-header[aria-expanded="true"]) {
+    border-color:#EE403D;
+    background: rgba(220, 233, 247, 0.20);
+    box-shadow:
+        0 1px 3px 0 rgba(0, 0, 0, 0.10),
+        0 1px 2px -1px rgba(0, 0, 0, 0.10);
+
+}
+.accordion-header {
+    line-height: 1.4;
+    cursor: pointer;
+    padding: clamp(16px, 2.5vw, 24px)
+             clamp(56px, 4vw, 64px)
+             clamp(16px, 2.5vw, 24px)
+             clamp(16px, 2.5vw, 24px);
+    transition: all 0.3s linear;         
+}
+.accordion-body {
+    padding:
+        clamp(12px, 2vw, 16.5px)
+        clamp(16px, 2.5vw, 24px)
+        clamp(6px, 1vw, 8px)
+        clamp(16px, 2.5vw, 24px);
+    border-top: 1px solid #F1F5F9;
+}
+.client-reviews-slider .testimonial-card blockquote ,
+.benefits-card-content p  ,
+.premium-service-content p ,
+.residential-fencing-content p ,
+.team-member-modal-content p,
+.about-section .section-title-wrapper p ,
+.contact-section .section-title-wrapper p ,
+.accordion-body p {
+    line-height: 1.62;
+}
+.accordion-icon {
+    height: clamp(28px, 3vw, 32px);
+    width: clamp(28px, 3vw, 32px);
+    background: #DCE9F7;
+    position: absolute;
+    top: 50%;
+    right: clamp(16px, 2vw, 24px);
+    transform: translateY(-50%);
+    transition:
+        background-color 0.3s linear,
+        transform 0.3s linear,
+        box-shadow 0.3s linear;
+}
+.accordion-icon svg {
+    transition: transform 0.35s linear;
+}
+.accordion-icon svg path {
+    transition:
+        stroke 0.3s linear,
+        opacity 0.3s linear;
+}
+
+/* hover effect */
+.accordion .accordion-header:hover .accordion-icon {
+    transform: translateY(-50%) scale(1.08);
+    box-shadow:0 10px 20px -10px rgba(238, 64, 61, 0.65);
+}
+/* active accordion */
+.accordion .accordion-header[aria-expanded="true"] {
+    color: #EE403D;
+}
+.accordion .accordion-header[aria-expanded="true"] .accordion-icon {
+    background-color: #EE403D;
+    transform: translateY(-50%) rotate(180deg);
+}
+/* icon rotate animation */
+.accordion .accordion-header[aria-expanded="true"] .accordion-icon svg {
+    transform: rotate(180deg);
+}
+.accordion .accordion-header[aria-expanded="true"] .accordion-icon svg path {
+    stroke: #FFFFFF;
+}
+/* plus → minus animation */
+.accordion .accordion-header[aria-expanded="true"] .accordion-icon svg path:last-child {
+    opacity: 0;
+}
 /* faq section end */
+
+/* contact section  */
+.contact-section .container > .row {
+    --bs-gutter-x: clamp(24px, 6vw, 100px);
+    --bs-gutter-y: clamp(35px, 6vw, 50px);
+}
+.contact-section .top-sub-title {
+    padding-left: clamp(14px, 2vw, 20px);
+}
+.contact-section .top-sub-title::before {
+    content: "";
+    inset: 0;
+    position: absolute;
+    height: 100%;
+    width: 4px;
+    background: #3675BA;
+    z-index: -1;
+}
+.fence-process-num,
+.service-coverage-area .section-title-wrapper p,
+.faq-fencing-section .section-title-wrapper p,
+.contact-section .section-title-wrapper p {
+    font-size: clamp(16px, 2vw, 20px);
+}
+.contact-info label ,
+.contact-section .section-title-wrapper p {
+    color: #344F63;
+}
+.contact-form-wrapper {
+    padding: clamp(20px, 4vw, 48px);
+}
+.contact-form-wrapper h4 {
+    line-height: 1.2;
+    letter-spacing: 0.025em;
+}
+.contact-info label {
+    color: #344F63;
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(13px, 1.2vw, 14px);
+    font-weight: 700;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+    margin-bottom: clamp(6px, 1vw, 8px);
+}
+.contact-form-wrapper .bottom-section {
+    margin-top: clamp(24px, 4vw, 40px);
+}
+.contact-form-wrapper .bottom-section p {
+    line-height: 1.33;
+    margin-top: clamp(12px, 2vw, 23px);
+}
+.team-member-modal-content .bravo-btn,
+.contact-form-wrapper .bottom-section p ,
+.bravo-header-info-item,
+.bravo-header-actions .bravo-btn{
+    font-size: 12px;
+}
+/* contact section  */
+
+/* footer section start */
+.footer-area {
+    padding: clamp(56px, 8vw, 88px) 0 clamp(24px, 4vw, 40px);
+}
+.footer-logo img {
+    max-width: clamp(140px, 20vw, 197px);
+}
+.footer-box-wrapper.footer-menu h5 {
+    line-height: 1.33;
+    letter-spacing: 0.025em;
+}
+
+.footer-box-wrapper ul li {
+    margin-bottom: clamp(10px, 2vw, 16px);
+}
+.footer-box-wrapper ul li:last-child{
+    margin-bottom: 0;
+}
+.other-link ,
+.copy-right-text ,
+.footer-contact-info a ,
+.footer-box-wrapper ul li a ,
+.footer-box-wrapper ul li ,
+.footer-box-wrapper p {
+    color: #DCE9F7;
+    transition: all 0.3s linear;
+}
+.other-link:hover,
+.footer-contact-info a:hover ,
+.footer-box-wrapper ul li:hover a, 
+.footer-box-wrapper ul li:hover{
+    color: #EE403D;
+}
+.residential-fencing-solutions ul li,
+.footer-menu ul li {
+    position: relative;
+    z-index: 1;
+    padding-left: clamp(12px, 1.5vw, 18px);
+}
+.residential-fencing-solutions ul li::before,
+.footer-menu ul li::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    height: 6px;
+    width: 6px;
+    background: #EE403D;
+    z-index: -1;
+    top: 9px;
+}
+.footer-contact-info a {
+    gap: 12px;
+}
+.footer-contact-info {
+    margin-bottom: clamp(10px, 2vw, 16px);
+}
+.footer-contact-info:last-child{
+    margin-bottom: 0;
+}
+.footer-contact-logo {
+    background-color: #fff;
+    padding: clamp(6px, 1vw, 8px);
+    border-radius: 6px;
+    transition: all 0.3s linear;
+}
+.footer-contact-logo > img {
+    height: clamp(36px, 4vw, 48px);
+    width: clamp(36px, 4vw, 48px);
+    transition: transform 0.3s linear;
+}
+/* hover effect */
+.footer-contact-logo:hover {
+    transform: translateY(-2px);
+}
+.bottom-footer-area {
+    border-top: 1px solid rgba(255, 255, 255, 0.20);
+    padding-top: clamp(20px, 3vw, 33px);
+    margin-top: clamp(40px, 6vw, 64px);
+}
+/* footer section end */
+
+
+
+/* about section start */
+
+.about-section .section-title-wrapper {
+    max-width: 896px;
+}
+.about-img-wrapper{
+   max-width: 1024px;
+}
+
+/* about section end */
+
+/* process section */
+.benefits-section .container ,
+.premium-services .container,
+.process-section .container {
+    max-width: 1048px;
+}
+.process-timeline-step-number {
+    border-radius: 50%;
+    height: clamp(40px, 5vw, 56px);
+    width: clamp(40px, 5vw, 56px);
+}
+.process-timeline-step-title {
+    padding: clamp(16px, 2.5vw, 24px) clamp(18px, 3vw, 25px);
+}
+.process-timeline-step-title h6 {
+    font-size: clamp(16px, 2vw, 18px);
+    line-height: 1.5;
+    letter-spacing: 0.025em;
+}
+.our-team .title-48, 
+.process-section .section-title-wrapper .title-48,
+.about-section .section-title-wrapper .title-48{
+    letter-spacing:-0.025em;
+}
+.process-timeline-wrapper {
+    position: relative;
+}
+
+/* line fixed relative to step numbers */
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 28px;
+    height: 2px;
+    width: 100%;
+    max-width: calc(100% - 292px);
+    background: rgba(54, 117, 186, 0.20);
+    z-index: -1;
+    transform: translateX(-50%);
+    margin-top: -1px;
+}
+/* process section */
+
+
+/* our team  */
+.our-team-card-wrapper .row {
+    --bs-gutter-y: clamp(24px, 4vw, 48px);
+}
+.our-team-card img ,
+.our-team-card{
+    transition: all 0.3s linear;
+}
+.our-team-card img {
+    border-radius: 16px;
+    background: #F1F5F9;
+}
+.top-sub-title ,
+.author-info p,
+.our-team-card-content p {
+    font-size: 14px;
+}
+.our-team-card-content h6 {
+    font-size: clamp(16px, 2vw, 18px);
+    color: #3675BA;
+    transition: all 0.3s linear;
+}
+.our-team-card:hover{
+    transform: translateY(-8px);
+}
+.our-team-card:hover .our-team-card-content h6{
+    color: #EF413D;
+}
+.our-team-card:hover img{
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* modal */
+.modal .btn-close {
+    height: 16px;
+    width: 16px;
+    background: #fff;
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    opacity: 0.7;
+    z-index: 1;
+}
+.member-designation {
+    color: #EE403D;
+    font-size: clamp(14px, 2vw, 16px);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+}
+.team-member-modal-content .bravo-btn {
+    padding: 7px 13px;
+    letter-spacing: 1.2px;
+}
+.modal {
+    --bs-modal-zindex: 1055;
+    --bs-modal-width: clamp(320px, 80vw, 800px);
+    --bs-modal-padding: clamp(24px, 4vw, 48px);
+    --bs-modal-border-radius: 16px;
+    --bs-modal-box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.10),
+                           0 4px 6px -4px rgba(0, 0, 0, 0.10);
+}
+.team-member-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: calc(50% - 79px);
+    z-index: 1;
+}
+.team-member-modal-content {
+    width: calc(100% - 320px);
+    margin-right: 0;
+    margin-left: auto;
+}
+.modal-backdrop {
+    background: rgba(0, 0, 0, 0.65);
+}
+.modal-backdrop.show {
+    opacity: 1;
+}
+/* our team  */
+
+/* residential-fencing-section */
+.residential-fencing-section .row {
+    --bs-gutter-x: clamp(24px, 4vw, 64px);
+    --bs-gutter-y: clamp(24px, 4vw, 50px);
+}
+.process-timeline-step-title, 
+.residential-fencing-solutions {
+    border: 1px solid #E2E8F0;
+}
+.residential-fencing-solutions ul li::before {
+    border-radius: 50%;
+    top: 11px;
+}
+.residential-fencing-content p a {
+    color: #83A57F;
+    text-decoration: underline;
+}
+.residential-fencing-content p a:hover{
+    text-decoration: none;
+}
+.residential-fencing-solutions {
+    padding: clamp(20px, 3vw, 33px);
+    margin-top: clamp(24px, 4vw, 40px);
+}
+.residential-fencing-solutions ul li {
+    text-decoration: underline;
+}
+.residential-fencing-solutions ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(10px, 2vw, 16px);
+}
+.residential-fencing-solutions ul > li {
+    flex: 1 0 calc(50% - clamp(10px, 2vw, 16px));
+}
+/* residential-fencing-section */
+
+/* fence-materials-section */
+
+.maintenance-services-section{
+    background: linear-gradient(0deg, rgba(158, 206, 245, 0.35) 0.03%, rgba(158, 206, 245, 0.00) 100%), #3675BA;
+}
+.maintenance-services-section .title-48{
+    line-height: 1;
+}
+.maintenance-services-card-icon {
+    border: 2px solid rgba(255, 255, 255, 0.20);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 37px;
+}
+.maintenance-services-card-title{
+    padding: 12px 20px;
+}
+.maintenance-services-section .container {
+    max-width: 1176px;
+}
+/* fence-materials-section */
+
+/* premium-services */
+.premium-services {
+    padding: clamp(64px, 10vw, 120px) 0 clamp(48px, 8vw, 96px);
+}
+.premium-services .row {
+    --bs-gutter-x: clamp(24px, 4vw, 48px);
+    --bs-gutter-y: clamp(24px, 4vw, 48px);
+}
+.premium-service-content h3 {
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.2;
+}
+/* premium-services */
+
+/* benefits-section */
+.benefits-section::before{
+    content: "";
+    inset: 0;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0.50) 100%);
+    z-index: 1;
+}
+.benefits-card-icon {
+    height: clamp(48px, 5vw, 64px);
+    max-width: clamp(48px, 5vw, 64px);
+    border-radius: 6px;
+}
+.benefits-card-icon img {
+    height: clamp(24px, 3vw, 32px);
+    width: clamp(24px, 3vw, 32px);
+}
+.benefits-card {
+    padding: clamp(20px, 3vw, 32px);
+}
+.benefits-card > div {
+    flex: 1 0 0;
+}
+.benefits-card-content p{
+    max-width: 348px;
+}
+/* benefits-section */
+
+/*  */
+.client-reviews-slider .testimonial-card blockquote {
+    font-size: 14px;
+    font-style: italic;
+}
+.swiper.client-reviews-slider {
+    padding: 0 42px;
+}
+.client-reviews-slider .testimonial-card {
+    border-radius: 0;
+    border-left: clamp(2px, 0.6vw, 4px) solid #EE403D;
+    padding: 0 10px 0 22px;
+    box-shadow: none;
+}
+.client-reviews-slider .author-info {
+    border-top: 0;
+    padding-top: 0;
+    margin-top: 45px;
+}
+.client-reviews-slider .swiper-icon {
+    height: clamp(25px, 4vw, 32px);
+    width: clamp(25px, 4vw, 32px);
+}
+.client-reviews-slider .swiper-icon svg {
+    height: clamp(12px, 1.5vw, 10px);
+    width: auto;
+}
+.client-reviews-slider .author-info h6 {
+    font-size: clamp(14px, 2vw, 16px);
+    line-height: 1.5;
+    letter-spacing: 0.025em;
+    margin-bottom: 0;
+}
+/*  */
+

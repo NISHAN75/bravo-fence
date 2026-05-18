@@ -1,29 +1,27 @@
 (function ($) {
     $(document).ready(function () {
 
+        function toggleCloseBtn(isOpen) {
+            $('.btn-close span:nth-child(1)').css({ transform: isOpen ? 'rotate(45deg)' : '', marginBottom: '0' });
+            $('.btn-close span:nth-child(2)').css({ transform: isOpen ? 'rotate(-45deg)' : '', marginTop: isOpen ? '-5px' : '0' });
+        }
+        const teamMemberModal = document.getElementById('teamMemberModal');
+        const teamMemberInput = document.getElementById('teamMemberInput');
+
+        if (teamMemberModal && teamMemberInput) {
+            teamMemberModal.addEventListener('shown.bs.modal', () => {
+                teamMemberInput.focus();
+            });
+        }
          // offcanvas humbarger
         let offcanvasElement = $('.header-offcanvas');
         offcanvasElement.on('show.bs.offcanvas', function () {
             $('.humbarger-btn').addClass('open');
-            $('.btn-close span:nth-child(1)').css({
-                transform: 'rotate(45deg)',
-                marginBottom: '0'
-            });
-            $('.btn-close span:nth-child(2)').css({
-                transform: 'rotate(-45deg)',
-                marginTop: '-5px'
-            });
+            toggleCloseBtn(true)
         });
         offcanvasElement.on('hide.bs.offcanvas', function () {
             $('.humbarger-btn').removeClass('open');
-            $('.btn-close span:nth-child(1)').css({
-                transform: '',
-                marginBottom: ''
-            });
-            $('.btn-close span:nth-child(2)').css({
-                transform: '',
-                marginTop: ''
-            });
+            toggleCloseBtn(false)
         });
         // offcanvas menu 
         function setupToggleMenu(triggerSelector, submenuClass, siblingClass) {
@@ -102,6 +100,24 @@
                 992: {
                     slidesPerView: 2,
                     spaceBetween: 48,
+                }
+            }, 
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+        let clientSlider = new Swiper(".client-reviews-slider", {
+            slidesPerView: 1, 
+            spaceBetween: 10,
+            breakpoints: {
+                576: {
+                    slidesPerView: 4,
+                    spaceBetween: 15,
+                },
+                992: {
+                    slidesPerView: 4,
+                    spaceBetween: 50,
                 }
             }, 
             navigation: {

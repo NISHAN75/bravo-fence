@@ -79,6 +79,7 @@
     flex: 1 0 100%;
 }
 /* mx auto */
+.process-timeline-step-title ,
 .branch-office-card ,
 .financing-options-img ,
 .financing-banner-card-img-info ,
@@ -93,10 +94,14 @@
 .financing-banner-card-img-info {
     max-width: 380px;
 }
+.benefits-card-content p ,
 .service-locations-info ,
 .financing-banner-card-img-wrapper,
 .financing-banner-card.version-2 .financing-banner-card-img-wrapper {
     max-width: 100%;
+}
+.branch-office-card {
+    max-width: 500px;
 }
 /* br d-none */
 br{
@@ -116,6 +121,27 @@ br{
     border-bottom-left-radius: 16px;
 }
 /* financing section */
+
+/* process section */
+.timeline-line {
+    max-width: calc(100% - 250px);
+}
+.process-timeline-step-title {
+    max-width: 400px;
+}
+.timeline-line {
+    top: 22px;
+}
+/* process section */
+
+/* our team  */
+.team-member-bg {
+    width: 250px;
+}
+.team-member-modal-content {
+    width: calc(100% - 250px);
+}
+/* our team  */
 
 
 
@@ -138,7 +164,18 @@ br{
 }
 /* banner section */
 
+/* our team  */
+.team-member-bg {
+    width: 100%;
+    position: relative;
+    height: 350px;
+    margin-bottom: 30px;
+}
+.team-member-modal-content {
+    width: 100%;
+}
 
+/* our team  */
 
 }
 
@@ -171,6 +208,11 @@ body {
 .top-sub-title {
     font-size: 12px;
 }
+/* residential-fencing-section */
+.residential-fencing-solutions ul > li {
+    flex: 1 0 100%;
+}
+/* residential-fencing-section */
 
 }
 
